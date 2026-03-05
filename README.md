@@ -1,0 +1,108 @@
+# TSP Route Optimizer — Route Optimization Project
+
+## Project Context
+
+This project was developed in an academic setting during an intensive **two-week development cycle**, following an approach inspired by **Agile methodologies**.
+
+The objective was to design and implement a functional application that explores different algorithmic approaches to solving the **Travelling Salesman Problem (TSP)**.
+
+Development was organized in short iterative cycles including:
+
+- defining the project scope and requirements
+- progressively implementing optimization algorithms
+- building a backend API
+- creating an interactive user interface
+- testing and comparing algorithm performance
+
+The project therefore serves both a **pedagogical purpose** (implementation and analysis of optimization algorithms) and a **software engineering purpose** (building a complete functional application).
+
+---Z
+
+## Objective
+
+The goal of the project is to build an application that allows users to:
+
+- select multiple cities in France
+- compute an optimized route visiting all selected cities
+- compare different algorithmic approaches
+- visualize the computed route on an interactive map
+
+The project also highlights the trade-offs between:
+
+- **solution optimality**
+- **computation time**
+- **algorithm scalability**
+
+---
+
+## Main Features
+
+The application includes:
+
+- an **interactive web interface** based on Leaflet maps
+- a **Flask API** responsible for running optimization algorithms
+- multiple **TSP solving algorithms**
+- an integrated **web terminal**
+- **API documentation** via OpenAPI / Swagger
+- a **CLI mode** for local execution and experimentation
+
+---
+
+## Implemented Algorithms
+
+Several approaches were implemented in order to compare their performance and behavior.
+
+| Algorithm | Type | Optimality | Typical Scale |
+|----------|------|------------|---------------|
+| Brute Force | Exact | Optimal | ~11 cities |
+| Branch & Bound | Exact | Optimal | ~14 cities |
+| 2-opt | Heuristic | Not guaranteed | Large |
+| Genetic Algorithm | Heuristic | Not guaranteed | Very large |
+
+These approaches illustrate the differences between:
+
+- **exact optimization algorithms**
+- **heuristic methods**
+- **evolutionary algorithms**
+
+---
+
+## System Architecture
+
+The project is organized into several main components:
+
+- **Frontend** – interactive web interface and visualization
+- **Backend API** – Flask server responsible for computations
+- **Algorithms module** – implementations of TSP solvers
+- **Dataset** – French cities database
+- **CLI** – command-line interface for local usage
+- **Testing & benchmarks** – scripts used to evaluate performance
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone <REPOSITORY_URL>
+cd <REPOSITORY_NAME>
+2. Create a virtual environment (recommended)
+python -m venv venv
+3. Activate the virtual environment
+Linux / Mac
+source venv/bin/activate
+Windows
+venv\Scripts\activate
+4. Install dependencies
+pip install -r requirements.txt
+5. Run the application
+Backend
+python app.py
+
+The Flask server will start at:
+
+http://127.0.0.1:5000
+6. Launch the frontend
+
+Open the following file in your browser:
+
+frontend/index.html

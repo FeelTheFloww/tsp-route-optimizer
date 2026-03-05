@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TSE - FindYourWay</title>
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="https://unpkg.com/leaflet-polylinedecorator"></script>
+</head>
+<body>
+  
+  <div id="app">
+    <aside id="sidebar">
+      <h1>TSE - FindYourWay</h1>
+      <a href="/docs.html" target="_blank" class="btn">
+  Documentation API
+</a>
+      <section id="controls">
+
+  
+        <div class="field">
+          <label for="city-count">Nombre de villes à afficher :</label>
+          <input
+            id="city-count"
+            type="number"
+            min="2"
+            max="1000"
+            value="20"
+          />
+          <small>(Affichage des N villes selon le filtre choisi)</small>
+        </div>
+
+        <div class="field">
+          <label for="city-filter">Filtre :</label>
+          <select id="city-filter">
+            <option value="population" selected>Par population</option>
+            <option value="alphabetical">Ordre alphabétique</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="algo-select">Algorithme :</label>
+          <select id="algo-select">
+            <option value="base">Ordre de base (défaut)</option>
+            <option value="bruteforce">Brute-Force</option>
+            <option value="branchbound">Branch &amp; Bound</option>
+            <option value="2opt">2-Opt</option>
+            <option value="genetic">Génétique</option>
+          </select>
+        </div>
+        <button id="btn-run" class="btn btn-primary">Calculer</button>
+      </section>
+      <section id="info">
+        <h2 class="block-title">Chemin et distance</h2>
+        <div id="path-info"></div>
+
+        <div class="button-row">
+          <button id="btn-clear-path" class="btn">Effacer le tracé</button>
+          <button id="btn-focus" class="btn">Centrer sur le chemin</button>
+          <button id="btn-reset-points" class="btn">Reset Points</button>
+        </div>
+      </section>
+
+      <section id="cli">
+        <div id="cli-header">
+          <span>Invite de commande </span>
+          <button id="cli-fullscreen" class="btn btn-small">Plein écran</button>
+          <button id="cli-toggle" class="btn btn-small">Afficher</button>
+        </div>
+
+        <div id="cli-body">
+          <div id="cli-output"></div>
+          <div id="cli-input-row">
+            <span class="cli-prompt">&gt;</span>
+            <input
+              id="cli-input"
+              type="text"
+              placeholder="help, list-villes (algos plus tard)"
+            />
+          </div>
+        </div>
+      </section>
+    </aside>
+    <main>
+      <div id="map"></div>
+      <button id="toggle-sidebar" class="floating-btn small">
+  </button>
+  <button id="floating-calc" class="floating-btn primary">
+    Calculer
+  </button>
+  <div id="quick-info" class="info-card"></div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
