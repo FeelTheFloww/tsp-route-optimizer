@@ -1,5 +1,7 @@
 # TSP Route Optimizer — Route Optimization Project
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Leaflet](https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white)
+
 ## Project Context
 
 This project was developed in an academic setting during an intensive **two-week development cycle**, following an approach inspired by **Agile methodologies**.
@@ -126,3 +128,13 @@ python CLI/CLI.py
 ## Documentation
 
 Project documentation (scoping note, PO meeting notes, Branch & Bound analysis, benchmarks — in French) lives in [`docs/`](docs/). The API is described in [`openAPI.yaml`](openAPI.yaml).
+
+---
+
+## 🗺️ Roadmap
+
+- [ ] Held–Karp dynamic programming as exact baseline
+- [ ] Real road distances via OSRM/OpenRouteService instead of haversine
+- [ ] Benchmark against Google OR-Tools
+- [ ] Dockerize backend + frontend
+- [ ] Simulated annealing and ant colony heuristics
