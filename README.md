@@ -16,7 +16,7 @@ Development was organized in short iterative cycles including:
 
 The project therefore serves both a **pedagogical purpose** (implementation and analysis of optimization algorithms) and a **software engineering purpose** (building a complete functional application).
 
----Z
+---
 
 ## Objective
 
@@ -83,26 +83,46 @@ The project is organized into several main components:
 ### 1. Clone the repository
 
 ```bash
-git clone <REPOSITORY_URL>
-cd <REPOSITORY_NAME>
-2. Create a virtual environment (recommended)
+git clone https://github.com/FeelTheFloww/tsp-route-optimizer.git
+cd tsp-route-optimizer
+```
+
+### 2. Create and activate a virtual environment (recommended)
+
+```bash
 python -m venv venv
-3. Activate the virtual environment
-Linux / Mac
+# Linux / Mac
 source venv/bin/activate
-Windows
+# Windows
 venv\Scripts\activate
-4. Install dependencies
-pip install -r requirements.txt
-5. Run the application
-Backend
-python app.py
+```
 
-The Flask server will start at:
+### 3. Install dependencies
 
-http://127.0.0.1:5000
-6. Launch the frontend
+```bash
+pip install -r requirement.txt
+```
 
-Open the following file in your browser:
+### 4. Run the backend
 
-frontend/index.html
+```bash
+python backend/app.py
+```
+
+The Flask server starts at `http://127.0.0.1:5000`.
+
+### 5. Launch the frontend
+
+Open `Site Version 1/index.html` in your browser.
+
+A CLI mode is also available:
+
+```bash
+python CLI/CLI.py
+```
+
+---
+
+## Documentation
+
+Project documentation (scoping note, PO meeting notes, Branch & Bound analysis, benchmarks — in French) lives in [`docs/`](docs/). The API is described in [`openAPI.yaml`](openAPI.yaml).
